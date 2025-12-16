@@ -1,0 +1,120 @@
+body {
+  background: linear-gradient(135deg, #f7971e 0%, #ffd200 50%, #83b4be 100%);
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+  animation: bgmove 10s ease-in-out infinite alternate;
+}
+
+@keyframes bgmove {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+.container {
+  background: rgba(236, 188, 124, 0.884);
+  max-width: 520px;
+  margin: 48px auto;
+  border-radius: 22px;
+  box-shadow: 0 8px 32px 0 rgba(32, 32, 64, 0.18), 0 1.5px 8px 0 rgba(0,0,0,0.08);
+  padding: 36px 28px 28px 28px;
+  text-align: center;
+  transition: box-shadow 0.3s;
+}
+.container:hover {
+  box-shadow: 0 12px 40px 0 rgba(32, 32, 64, 0.22), 0 2px 12px 0 rgba(0,0,0,0.10);
+}
+
+h2, h3 {
+  color: #21d4fd;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 8px #ffd20033;
+}
+
+input, select, button {
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1.5px solid #ffd200;
+  width: 92%;
+  font-size: 1.08rem;
+  box-sizing: border-box;
+  background: #fffefb;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border: 2px solid #21d4fd;
+  box-shadow: 0 0 8px #21d4fd44;
+}
+
+button {
+  background: linear-gradient(90deg, #21d4fd 0%, #b721ff 100%);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px #b721ff22;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #b721ff 0%, #21d4fd 100%);
+  transform: translateY(-2px) scale(1.04);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: linear-gradient(90deg, #9855ce 60%, #f7971e22 100%);
+  margin: 12px 0;
+  padding: 18px 14px;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(33,212,253,0.07);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-left: 5px solid #ffd200;
+  position: relative;
+  transition: box-shadow 0.2s;
+}
+li:hover {
+  box-shadow: 0 4px 18px #21d4fd22;
+  border-left: 5px solid #b721ff;
+}
+
+li b {
+  color: #f4f3f5;
+  font-size: 1.1em;
+}
+
+select {
+  background: hsl(180, 11%, 96%);
+}
+
+a {
+  color: #d0d866;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+a:hover {
+  text-decoration: underline;
+  color: #21d4fd;
+}
+
+@media (max-width: 600px) {
+  .container {
+    max-width: 99vw;
+    padding: 12px 2vw;
+  }
+  input, select, button {
+    width: 100%;
+  }
+}
